@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Enterprise Learning Management System for corporate training">
+  <meta name="author" content="Your Company">
+  <link rel="stylesheet" href="styles.css">
+  <title>Corporate Learning Hub</title>
+</head>
+<body>
+  <header class="app-header" role="banner">
+    <h1>Corporate Learning Hub</h1>
+    <nav class="navigation" aria-label="Main">
+      <button id="user-management-btn" class="nav-btn" aria-controls="user-management-panel">User Management</button>
+      <button id="progress-tracking-btn" class="nav-btn" aria-controls="progress-tracking-panel">Progress Tracking</button>
+      <button id="reporting-btn" class="nav-btn" aria-controls="reporting-panel">Reporting</button>
+      <button id="recommendations-btn" class="nav-btn" aria-controls="recommendations-panel">Learning Recommendations</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="user-management-panel" class="side-panel" aria-labelledby="user-management-heading">
+      <h2 id="user-management-heading">User Management</h2>
+      <p>Here you can manage users, assign roles, and monitor user activity.</p>
+    </section>
+
+    <section id="progress-tracking-panel" class="side-panel" aria-labelledby="progress-tracking-heading">
+      <h2 id="progress-tracking-heading">Progress Tracking</h2>
+      <p>Track individual and team progress through training modules.</p>
+    </section>
+
+    <section id="reporting-panel" class="side-panel" aria-labelledby="reporting-heading">
+      <h2 id="reporting-heading">Reporting</h2>
+      <p id="report-content">Detailed training completion rates, user activity reports, and key insights will be displayed here.</p>
+    </section>
+
+    <section id="recommendations-panel" class="side-panel" aria-labelledby="recommendations-heading">
+      <h2 id="recommendations-heading">Personalized Learning Recommendations</h2>
+      <ul id="recommendations-list">
+        <!-- Personalized recommendations will be dynamically injected here -->
+      </ul>
+      <p id="recommendations-info">Here are some personalized courses for you. Each recommendation includes a description and an estimated suitability score based on your preferences.</p>
+    </section>
+
+    <div id="main-content" class="main-content" role="main">
+      <h2>Welcome to the Corporate Learning Hub</h2>
+      <p>Select an option from the navigation menu to get started.</p>
+    </div>
+    <button id="instructions-btn" class="btn" aria-expanded="false" aria-controls="help-panel">Help</button>
+    <div id="help-panel" class="help-panel" role="region" aria-live="assertive" hidden>
+      <h2>Instructions</h2>
+      <p id="help-content">Select a button in the navigation menu to view panel details. Dynamic instructions will appear here.</p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
